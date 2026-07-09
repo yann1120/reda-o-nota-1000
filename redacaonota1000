@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-book Redação Nota 1000 no ENEM</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#f4f4f4;
+color:#222;
+}
+
+header{
+background:#08142c;
+color:#fff;
+padding:60px 20px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+display:flex;
+flex-wrap:wrap;
+align-items:center;
+gap:40px;
+}
+
+header img{
+width:380px;
+max-width:100%;
+border-radius:10px;
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.hero{
+flex:1;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+color:#ffc107;
+}
+
+.hero p{
+font-size:20px;
+line-height:1.6;
+margin-bottom:20px;
+}
+
+.botao{
+display:inline-block;
+padding:18px 40px;
+background:#ffc107;
+color:#000;
+text-decoration:none;
+font-size:22px;
+font-weight:bold;
+border-radius:8px;
+transition:.3s;
+}
+
+.botao:hover{
+background:#ffda44;
+transform:scale(1.05);
+}
+
+section{
+padding:70px 20px;
+}
+
+h2{
+text-align:center;
+font-size:36px;
+margin-bottom:40px;
+color:#08142c;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+max-width:1100px;
+margin:auto;
+}
+
+.card{
+background:#fff;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.card h3{
+color:#08142c;
+margin-bottom:15px;
+}
+
+ul{
+padding-left:20px;
+line-height:2;
+}
+
+.preco{
+background:#08142c;
+color:white;
+text-align:center;
+padding:70px 20px;
+}
+
+.preco h2{
+color:white;
+margin-bottom:20px;
+}
+
+.valor{
+font-size:70px;
+color:#ffc107;
+font-weight:bold;
+margin:20px 0;
+}
+
+footer{
+background:#000;
+color:#fff;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:34px;
+}
+
+.valor{
+font-size:50px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<img src="ebook.jpg" alt="E-book Nota 1000">
+
+<div class="hero">
+
+<h1>Como Escrever uma Redação Nota 1000 no ENEM</h1>
+
+<p>
+Aprenda exatamente o método utilizado pelos alunos que conquistam notas máximas no ENEM.
+</p>
+
+<p>
+Domine estrutura, argumentos, repertórios, conectivos, proposta de intervenção e tenha acesso a redações nota 1000 comentadas.
+</p>
+
+<a href="#comprar" class="botao">
+QUERO GARANTIR AGORA
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+<section>
+
+<h2>O que você vai aprender</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>✔ As 5 Competências do ENEM</h3>
+<p>Aprenda como cada competência é avaliada e como conquistar a nota máxima.</p>
+</div>
+
+<div class="card">
+<h3>✔ Estrutura Perfeita</h3>
+<p>Descubra como montar Introdução, Desenvolvimento e Conclusão da forma correta.</p>
+</div>
+
+<div class="card">
+<h3>✔ Passo a Passo</h3>
+<p>Do entendimento do tema até a revisão final da redação.</p>
+</div>
+
+<div class="card">
+<h3>✔ Conectivos</h3>
+<p>Lista completa dos conectivos que deixam sua redação muito mais organizada.</p>
+</div>
+
+<div class="card">
+<h3>✔ Proposta de Intervenção</h3>
+<p>Aprenda os 5 elementos obrigatórios para fechar sua redação com excelência.</p>
+</div>
+
+<div class="card">
+<h3>✔ Redações Nota 1000</h3>
+<p>Modelos completos comentados para você usar como referência.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Conteúdo do E-book</h2>
+
+<div class="grid">
+
+<div class="card">
+<ul>
+<li>Introdução</li>
+<li>O que é a redação do ENEM</li>
+<li>As 5 competências</li>
+<li>Estrutura da redação</li>
+<li>Passo a passo para escrever</li>
+<li>Como criar uma tese forte</li>
+<li>Desenvolvimento de argumentos</li>
+<li>Repertório sociocultural</li>
+</ul>
+</div>
+
+<div class="card">
+<ul>
+<li>Conectivos</li>
+<li>Modelos de introdução</li>
+<li>Modelos de desenvolvimento</li>
+<li>Conclusão completa</li>
+<li>Erros que tiram pontos</li>
+<li>10 redações inéditas</li>
+<li>Temas para treino</li>
+<li>Plano de estudos</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Para quem é este material?</h2>
+
+<div class="grid">
+
+<div class="card">
+🎓 Estudantes que vão fazer o ENEM.
+</div>
+
+<div class="card">
+📚 Quem deseja melhorar rapidamente a escrita.
+</div>
+
+<div class="card">
+🏆 Quem busca uma nota acima de 900 ou até 1000.
+</div>
+
+</div>
+
+</section>
+
+<section class="preco" id="comprar">
+
+<h2>Garanta agora seu E-book</h2>
+
+<p>Pagamento único.</p>
+
+<div class="valor">
+R$ 9,50
+</div>
+
+<a href="https://pay.kiwify.com.br/ej6ydmr"
+   class="botao"
+   target="_blank"
+   rel="noopener">
+COMPRAR AGORA
+</a>
+
+<p style="margin-top:25px;font-size:18px;">
+Acesso imediato após a confirmação do pagamento.
+</p>
+
+</section>
+
+<footer>
+
+© 2026 - Todos os direitos reservados.
+
+</footer>
+
+</body>
+</html>
